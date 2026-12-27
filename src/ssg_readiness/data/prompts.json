@@ -1,0 +1,97 @@
+{
+  "version": "0.1-sample",
+  "note": "A public sample only. The full SSG prompt library stays private.",
+  "prompts": [
+    {
+      "id": "P-001",
+      "title": "Turn meeting notes into action items",
+      "roles": ["manager", "board", "staff"],
+      "tags": ["meetings", "summary", "action items"],
+      "prompt": "Here are my notes from today's meeting. List every decision made and every action item, with the owner and due date if stated. Flag any action item with no owner."
+    },
+    {
+      "id": "P-002",
+      "title": "Draft a donor thank-you note",
+      "roles": ["development", "staff", "board"],
+      "tags": ["donor", "email", "nonprofit"],
+      "prompt": "Draft a warm, specific thank-you note to a donor who gave to [program]. Keep it under 150 words. Use only these facts: [facts]. Do not invent any details."
+    },
+    {
+      "id": "P-003",
+      "title": "Plain-language policy summary",
+      "roles": ["board", "manager", "hr"],
+      "tags": ["policy", "summary", "governance"],
+      "prompt": "Summarize this policy for staff in plain language: what it requires, who it applies to, and what to do if they are unsure. Keep it to one page."
+    },
+    {
+      "id": "P-004",
+      "title": "First draft of a job description",
+      "roles": ["hr", "manager"],
+      "tags": ["hiring", "job description"],
+      "prompt": "Draft a job description for a [role] using these responsibilities and requirements: [list]. Use inclusive language and flag any requirement that may not be essential."
+    },
+    {
+      "id": "P-005",
+      "title": "Find gaps in a process",
+      "roles": ["manager", "operations", "staff"],
+      "tags": ["process", "operations", "documentation"],
+      "prompt": "Here is how we currently do [process], step by step. Point out missing steps, unclear handoffs and places where work could get stuck. Ask me questions before suggesting changes."
+    },
+        {
+      "id": "P-006",
+      "title": "Check a draft for sensitive information",
+      "roles": ["staff", "manager", "board", "hr"],
+      "tags": ["governance", "privacy", "review"],
+      "prompt": "Before I share this draft outside our organization, list anything that looks confidential or personal: names, contact details, financial figures, health information or internal plans. Don't rewrite it. For each item, say why it may be sensitive."
+    },
+    {
+      "id": "P-007",
+      "title": "Outline an AI use policy",
+      "roles": ["board", "manager", "hr"],
+      "tags": ["policy", "governance", "ai policy"],
+      "prompt": "Draft an outline for a one-page AI use policy for a [type and size] organization. Cover approved tools, information that must never be entered, human review of AI output, and who to contact with questions. Ask me three questions about our organization before you start."
+    },
+    {
+      "id": "P-008",
+      "title": "Build a board meeting agenda",
+      "roles": ["board"],
+      "tags": ["meetings", "agenda", "board"],
+      "prompt": "Create an agenda for a [length] board meeting using these items: [list]. Put decisions before updates, assign a time to each item, and mark which items need a vote. Flag any item that seems to need materials sent in advance."
+    },
+    {
+      "id": "P-009",
+      "title": "Explain a technical topic to non-technical leaders",
+      "roles": ["manager", "it", "board"],
+      "tags": ["communication", "explain", "technology"],
+      "prompt": "Explain [topic] to a group of non-technical leaders in under 200 words. Use one everyday comparison, say why it matters to our organization, and end with the one decision they need to make. Avoid jargon."
+    },
+    {
+      "id": "P-010",
+      "title": "First draft of a grant report narrative",
+      "roles": ["development", "staff"],
+      "tags": ["grant", "nonprofit", "report"],
+      "prompt": "Draft the narrative section of a grant report for [program] using only these outcomes and figures: [facts]. Follow the funder's questions: [questions]. Mark any question my facts don't answer instead of filling the gap."
+    },
+    {
+      "id": "P-011",
+      "title": "Turn a process into a checklist",
+      "roles": ["operations", "staff", "manager"],
+      "tags": ["process", "checklist", "documentation"],
+      "prompt": "Turn this description of how we do [process] into a numbered checklist someone new could follow. Note who does each step, and list any step where my description is unclear."
+    },
+    {
+      "id": "P-012",
+      "title": "Find tasks worth automating",
+      "roles": ["manager", "staff", "operations"],
+      "tags": ["automation", "readiness", "workflow"],
+      "prompt": "Here is a list of tasks my team does each week: [list]. Sort them into three groups: good candidates for AI help now, possible later with better processes, and tasks that should stay with people. Explain each choice in one line."
+    },
+    {
+      "id": "P-013",
+      "title": "Prepare for a difficult conversation",
+      "roles": ["manager", "hr"],
+      "tags": ["leadership", "feedback", "communication"],
+      "prompt": "I need to talk with [role] about [situation]. Help me plan: my main point in one sentence, two likely reactions and how to respond to each, and a clear next step to agree on. Keep it respectful and specific."
+    }
+  ]
+}

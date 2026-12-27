@@ -1,0 +1,30 @@
+{
+  "version": "0.1-draft",
+  "org_types": {
+    "nonprofit_board": [
+      "Who on the board or staff is accountable for how AI is used?",
+      "Is there a written AI use policy, and has the board approved it?",
+      "Which donor, client or member information must never be entered into AI tools?",
+      "Which AI tools are approved, and who approves new ones?",
+      "How will the board hear about AI use, problems or incidents?",
+      "Is AI-assisted content reviewed by a person before it goes to donors or the public?",
+      "When will the policy be reviewed again?"
+    ],
+    "small_business": [
+      "Who decides which AI tools the business uses?",
+      "What customer or employee information must never be entered into AI tools?",
+      "Do your vendor contracts say how AI tools may use your data?",
+      "Is AI-assisted work checked by a person before it reaches a customer?",
+      "How will staff report a mistake or a data exposure involving AI?",
+      "When will you review your AI rules again?"
+    ],
+    "corporate_team": [
+      "Which company AI policy applies to this team, and has everyone read it?",
+      "Which tools are sanctioned by IT and security for this team's work?",
+      "What data classifications are off-limits for AI tools?",
+      "Where is AI used in decisions about people (hiring, performance), and who reviews it?",
+      "How are AI outputs checked before they are used in decisions or shared externally?",
+      "Who should hear about an AI-related incident, and how fast?"
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "version": "0.1-draft",
+  "scale_note": "Each answer is scored 1 (lowest readiness) to 4 (highest readiness).",
+  "dimensions": [
+    {"id": "leadership", "name": "Leadership & Strategy"},
+    {"id": "people", "name": "People & Skills"},
+    {"id": "data", "name": "Data & Systems"},
+    {"id": "governance", "name": "Governance & Risk"}
+  ],
+  "questions": [
+    {
+      "id": "L1",
+      "dimension": "leadership",
+      "text": "Has leadership named a goal for how the organization will use AI?",
+      "options": {
+        "1": "No goal, and AI hasn't come up at the leadership level",
+        "2": "It has been discussed, but nothing is decided",
+        "3": "A goal exists, but no one owns it",
+        "4": "A written goal with a named owner and a way to measure it"
+      }
+    },
+    {
+      "id": "L2",
+      "dimension": "leadership",
+      "text": "Is time or budget set aside for AI adoption?",
+      "options": {
+        "1": "None",
+        "2": "People experiment on their own time",
+        "3": "Some time or money, decided case by case",
+        "4": "A dedicated budget or protected time in the plan"
+      }
+    },
+    {
+      "id": "P1",
+      "dimension": "people",
+      "text": "How are staff using AI tools today?",
+      "options": {
+        "1": "Not at all, or we don't know",
+        "2": "A few people, informally",
+        "3": "Many people, for specific tasks",
+        "4": "Most people, and they share what works with each other"
+      }
+    },
+    {
+      "id": "P2",
+      "dimension": "people",
+      "text": "What AI training have staff received?",
+      "options": {
+        "1": "None",
+        "2": "Self-taught only",
+        "3": "One-time training or workshop",
+        "4": "Ongoing training tied to their roles"
+      }
+    },
+    {
+      "id": "D1",
+      "dimension": "data",
+      "text": "Where does the organization's working information live?",
+      "options": {
+        "1": "Mostly paper, email attachments or personal drives",
+        "2": "Some shared drives, but scattered and inconsistent",
+        "3": "Mostly in shared cloud tools",
+        "4": "Organized cloud systems with clear access permissions"
+      }
+    },
+    {
+      "id": "D2",
+      "dimension": "data",
+      "text": "Are your recurring processes written down?",
+      "options": {
+        "1": "No, they live in people's heads",
+        "2": "A few are documented",
+        "3": "Most key processes are documented",
+        "4": "Documented and reviewed regularly"
+      }
+    },
+    {
+      "id": "G1",
+      "dimension": "governance",
+      "text": "Does the organization have an AI use policy?",
+      "options": {
+        "1": "No policy",
+        "2": "Informal guidance only",
+        "3": "A written policy",
+        "4": "A written policy that staff are trained on and that is reviewed regularly"
+      }
+    },
+    {
+      "id": "G2",
+      "dimension": "governance",
+      "text": "Do staff know which information must never be entered into AI tools, and which tools are approved?",
+      "options": {
+        "1": "No",
+        "2": "Some people know",
+        "3": "There is a list, but it isn't widely known",
+        "4": "Clear rules, an approved-tools list, and staff know both"
+      }
+    }
+  ],
+  "stages": [
+    {
+      "id": "automate",
+      "name": "Automate",
+      "min_total": 8,
+      "max_total": 16,
+      "summary": "Start by using AI to take routine, low-risk tasks off people's plates, while you put basic guardrails in place.",
+      "next_steps": [
+        "Pick two or three repetitive, low-risk tasks to try with an approved AI tool",
+        "Write a one-page AI use guideline, including what must never be entered",
+        "Name one person to own AI adoption"
+      ]
+    },
+    {
+      "id": "elevate",
+      "name": "Elevate",
+      "min_total": 17,
+      "max_total": 25,
+      "summary": "Use AI to raise the quality of people's work: better drafts, analysis and decisions, with humans firmly in the loop.",
+      "next_steps": [
+        "Train staff on role-specific use cases",
+        "Document the processes where AI will help, before adding AI to them",
+        "Turn your guidance into a written policy that staff are trained on"
+      ]
+    },
+    {
+      "id": "delegate",
+      "name": "Delegate",
+      "min_total": 26,
+      "max_total": 32,
+      "summary": "You're ready to hand defined, well-governed workflows to AI agents, with clear oversight and review.",
+      "next_steps": [
+        "Choose one documented workflow to hand to an AI agent, with a human approval step",
+        "Set up logging and regular review of what agents do",
+        "Measure results against the goal leadership set"
+      ]
+    }
+  ],
+  "rules": {
+    "delegate_requires_governance_average": 3.0,
+    "rule_note": "An organization cannot reach Delegate unless its Governance & Risk average is at least 3.0, however high its other scores."
+  }
+}
